@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LMDT — Haxball Team</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#0b0f1a;
+  color:white;
+}
+
+header{
+  background:#000;
+  text-align:center;
+  padding:25px;
+  border-bottom:3px solid gold;
+}
+
+header img{
+  width:110px;
+  border-radius:50%;
+}
+
+header h1{
+  color:gold;
+  margin:10px 0 0;
+}
+
+nav{
+  background:#0f172a;
+  text-align:center;
+  padding:12px;
+}
+
+nav a{
+  color:gold;
+  margin:0 12px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+section{
+  padding:25px;
+}
+
+h2{
+  text-align:center;
+  color:gold;
+}
+
+.card{
+  max-width:1000px;
+  margin:20px auto;
+  background:#111827;
+  padding:20px;
+  border-radius:14px;
+  border:1px solid gold;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:12px;
+  text-align:center;
+}
+
+th{
+  background:#000;
+  color:gold;
+}
+
+tr:nth-child(even){
+  background:#1f2937;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:15px;
+}
+
+.player{
+  background:#0f172a;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid gold;
+  text-align:center;
+}
+
+footer{
+  background:#000;
+  text-align:center;
+  padding:18px;
+  color:gold;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.discord{ background:#5865F2; color:white; }
+.whatsapp{ background:#25D366; color:white; }
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="escudo.png">
+<h1>LA MAMA DE TANCHI (LMDT)</h1>
+<p>Equipo Competitivo de Haxball</p>
+<p>HEL • IPF • HAXPRO</p>
+</header>
+
+<nav>
+<a href="#proximo">Próximo</a>
+<a href="#ligas">Ligas</a>
+<a href="#resultados">Resultados</a>
+<a href="#tablas">Tablas</a>
+<a href="#plantel">Plantel</a>
+</nav>
+
+<section id="proximo">
+<h2>🔥 Próximo Partido</h2>
+<div class="card">
+<p><strong>LMDT vs Dragones</strong></p>
+<p>📅 10 Marzo — 🕘 21:00</p>
+<p>🏆 Liga HEL</p>
+</div>
+</section>
+
+<section id="ligas">
+<h2>🏆 Ligas</h2>
+<div class="card">
+<p>Participamos en las principales ligas competitivas:</p>
+<ul>
+<li>⚽ HEL</li>
+<li>⚽ IPF</li>
+<li>⚽ HAXPRO</li>
+</ul>
+</div>
+</section>
+
+<section id="resultados">
+<h2>🏁 Últimos Resultados</h2>
+<div class="card">
+<table>
+<tr><th>Partido</th><th>Resultado</th><th>Liga</th></tr>
+<tr><td>LMDT vs Halcones</td><td>5 — 2 ✅</td><td>HEL</td></tr>
+<tr><td>LMDT vs Titanes</td><td>3 — 3 🤝</td><td>IPF</td></tr>
+<tr><td>LMDT vs Fénix</td><td>2 — 4 ❌</td><td>HAXPRO</td></tr>
+</table>
+</div>
+</section>
+
+<section id="tablas">
+<h2>📊 Tablas de Posiciones</h2>
+
+<div class="card">
+<h3>HEL</h3>
+<table>
+<tr><th>#</th><th>Equipo</th><th>Pts</th></tr>
+<tr><td>1</td><td>LMDT</td><td>12</td></tr>
+<tr><td>2</td><td>Halcones</td><td>9</td></tr>
+<tr><td>3</td><td>Dragones</td><td>6</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>IPF</h3>
+<table>
+<tr><th>#</th><th>Equipo</th><th>Pts</th></tr>
+<tr><td>1</td><td>Titanes</td><td>10</td></tr>
+<tr><td>2</td><td>LMDT</td><td>8</td></tr>
+<tr><td>3</td><td>Leones</td><td>5</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h3>HAXPRO</h3>
+<table>
+<tr><th>#</th><th>Equipo</th><th>Pts</th></tr>
+<tr><td>1</td><td>Fénix</td><td>11</td></tr>
+<tr><td>2</td><td>LMDT</td><td>7</td></tr>
+<tr><td>3</td><td>Raptors</td><td>4</td></tr>
+</table>
+</div>
+
+</section>
+
+<section id="plantel">
+<h2>👥 Plantel</h2>
+<div class="card grid">
+
+<div class="player">Tanchi<br><small>Capitán</small></div>
+<div class="player">Gonza<br><small>Delantero</small></div>
+<div class="player">Nico<br><small>Arquero</small></div>
+<div class="player">Fede<br><small>Defensa</small></div>
+<div class="player">Leo<br><small>Mediocampo</small></div>
+<div class="player">Nacho<br><small>Suplente</small></div>
+
+</div>
+</section>
+
+<section style="text-align:center">
+<h2>💬 Comunidad</h2>
+<a class="btn discord" href="#" target="_blank">Discord</a>
+<a class="btn whatsapp" href="#" target="_blank">WhatsApp</a>
+</section>
+
+<footer>
+LMDT — La Mama de Tanchi 🖤💛 | Haxball Team
+</footer>
+
+</body>
+</html>
